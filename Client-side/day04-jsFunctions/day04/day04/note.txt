@@ -1,0 +1,14 @@
+function statment 
+
+- more arguments -> function parameters 
+- call sum() --> undefined 
+-   sum -> body function 
+- hoisting 
+- 2 functions with same name -> second
+
+expression 
+
+- not hoisted ( type error)
+- var x = function add  -> add not used
+
+

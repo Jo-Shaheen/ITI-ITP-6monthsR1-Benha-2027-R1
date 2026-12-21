@@ -1,0 +1,149 @@
+h2{
+    color: navy;
+   
+}
+h3{
+    color: darkblue;
+    
+}
+
+p{
+    color: rgb(0, 0, 0);
+    
+}
+#P2-coloured{
+    color: green;
+    
+}
+.class-selected-p{
+    color: blue;
+    
+}
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+}
+.Q2{
+    background-color: lightblue;
+    text-align: center;
+    font-family: "Arial", sans-serif;
+    
+    background-image: url("../day02/assets/2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.link{
+    color: red;
+    text-decoration: none;
+}
+.Q3{
+    width: 300px;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin: 20px;
+    border-radius: 12px;
+    line-height: 1.8;
+    margin: auto
+    
+}
+.Q3 h2{
+    color: darkred;
+    letter-spacing: 1px;
+}
+.Q4{
+    background-color: lightgray;
+    
+    
+}
+.div1 {
+    background-color: Navy;
+    display: inline-block;
+
+}
+.div2 {
+    background-color: Darkblue;
+    display: inline-block;
+    display: none;
+}
+.div3{
+    background-color: Gray;
+    display: inline-block;
+}
+.card{
+    width:250px;
+    height: 150px;
+    background-color: lightgray;
+    position: relative;
+    
+}
+.card-span{
+    color: red;
+    font-weight: bold;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: rgb(0, 0, 0);
+    color:white
+}
+.stack{
+    position: relative;
+    height: 200px;
+}
+.stack .div1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: red;
+    width: 120px;
+    height: 120px;
+    z-index: 3;
+}
+
+.stack .div2 {
+    display: block; /* overrides display: none from .div2 */
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    background-color: blue;
+    width: 120px;
+    height: 120px;
+    z-index: 1;
+}
+.overflow-box {
+    height: 100px;
+    width: 300px;
+    border: 1px solid #333;
+    padding: 8px;
+    overflow: auto;   
+}
+
+.q5-list li:first-child {
+    font-weight: bold;
+}
+
+.q5-list li:last-child {
+    color: red;
+}
+
+.q5-link {
+    color: navy;
+    text-decoration: none;
+}
+
+.q5-link:hover {
+    color: orange;
+}
+
+.long-text::first-letter {
+    font-size: 32px;
+    font-weight: bold;
+    color: darkred;
+}
+
+.q5-heading::before {
+    content: "★ ";
+    color: goldenrod;
+}
+

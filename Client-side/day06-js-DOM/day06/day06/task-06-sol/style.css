@@ -1,0 +1,214 @@
+.slider {
+    width: 600px;
+    max-width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.slides img {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.slides img.active {
+    display: block;
+}
+
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+
+/*-------*/
+/* ===== Base & Theme (Task 3) ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+h2 {
+    text-align: center;
+    color: #2563eb;
+    margin-top: 40px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+body.dark-mode h2 {
+    color: #60a5fa;
+    border-bottom-color: #334155;
+}
+
+/* ===== Shared Form Controls & Buttons ===== */
+input[type="text"],
+input[type="number"],
+textarea {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    color: #222;
+    box-sizing: border-box;
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="number"],
+body.dark-mode textarea {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 4px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* ===== Task 1: Student Table ===== */
+#div-studentName,
+#div-studentAge {
+    margin-bottom: 10px;
+}
+
+#nameError,
+#ageError {
+    color: #dc2626;
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+#studentTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fff;
+}
+
+#studentTable th,
+#studentTable td {
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    text-align: center;
+}
+
+#studentTable th {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+body.dark-mode #studentTable {
+    background-color: #1e293b;
+}
+
+body.dark-mode #studentTable th,
+body.dark-mode #studentTable td {
+    border-color: #475569;
+}
+
+#studentTable button {
+    background-color: #dc2626;
+    padding: 5px 12px;
+}
+
+#studentTable button:hover {
+    background-color: #b91c1c;
+}
+
+/* ===== Task 2: Count Elements Form ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+body.dark-mode form {
+    background-color: #1e293b;
+    border-color: #475569;
+}
+
+form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+textarea#output {
+    width: 100%;
+    min-height: 60px;
+    resize: vertical;
+}
+
+/* ===== Task 3: Theme Toggle ===== */
+#themeToggleBtn {
+    display: block;
+    margin: 12px auto;
+}
+
+/* ===== Task 4: Slider ===== */
+.slider {
+    width: 600px;
+    max-width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.slides img {
+    display: none;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.slides img.active {
+    display: block;
+}
+
+#Stop {
+    background-color: #dc2626;
+}
+
+#Stop:hover {
+    background-color: #b91c1c;
+}
+
+/* ===== Task 5: On-Off Switch ===== */
+#switchImg {
+    display: block;
+    max-width: 150px;
+    height: auto;
+    margin: 10px auto;
+}

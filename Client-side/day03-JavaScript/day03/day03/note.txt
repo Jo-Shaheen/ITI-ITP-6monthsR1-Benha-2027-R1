@@ -1,0 +1,84 @@
+var 
+redeclare 
+reassign 
+hoisting 
+added to window object 
+function scope 
+
+let 
+reassign
+not hoisted (tdz)
+block scope
+not added to window
+
+types ( primitive , refrence (non primitive))
+        string
+        number (float , integer)
+        boolean 
+        undefined 
+        null
+        symbol
+                       array , object 
+
+
+undefined + undefined => nan
+typeof nan -> number
+null + null = 0 
+typeof(null)= object
+
+casting 
+number to string -> String(x)
+string to number -> Number , parseInt , parsefloat
+falsy values 
+boolean  -> boolean(0)
+boolean  -> boolean("")
+boolean  -> boolean(undefined)
+boolean  -> boolean(null)
+boolean  -> boolean(false)
+
+type coercion 
+string + number --> string 
+string - number --> number 
+
+operators 
+arithmetic +,-,*,% ,**
+10/0 -> infinty
+-/0  -infinty 
+
+assignment 
+==
+===
++=
+-=
+*=
+
+logical 
+
+And , or , not 
+
+(string && string ) => short circuit 
+
+---------------------------------------------------------------------
+
+x =10
+x="10"
+
+x==y  10 == 10
+      10 === "10" 
+
+// console.log(10 != "10")
+// console.log(10 !== "10")
+
+
+-------------------------------------------------------------------
+
+loops ( for , while , do while)
+
+conditions ( if , else - if , ternary operators ? - switch)
+
+break , continue 
+
+document.write , writeln  can add style and classes 
+
+
+template literals 

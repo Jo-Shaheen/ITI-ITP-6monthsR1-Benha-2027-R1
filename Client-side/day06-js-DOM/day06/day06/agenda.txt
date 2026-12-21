@@ -1,0 +1,47 @@
+- how to select elements
+    getElementById -> element or null
+    getElementsByClassName  collection -- (object)
+    getElementsByTagName    collection
+    getElementsByName
+    querySelector css selector    firstmatch 
+    querySelectorAll  node list all matchs 
+
+document.links(forms , body ----)
+  links -> href 
+
+firstChild, firstElementChild ( last )
+
+setAttribute("attr" , "value")
+hasAttribute   boolean 
+removeAttribute  
+getAttribute  
+toggleAttribute  
+
+- setTimeOut    // window 
+-setInterval
+
+- change style   
+ element.style.cssProperty =  value 
+ cssText = "background-color:red;padding:2px"
+ className ( string )
+ classList ( array  add, remove , toggle )
+- create child
+ createElement("li")
+
+parent.append(child )  -> node , string 
+        appendChild (node)
+
+child.remove()
+
+parent.removeChild(child)
+
+
+--------------------------------------------
+
+BOM
+fireEvent
+LocalStorage
+sessionStorage
+Ajax
+cookies
+

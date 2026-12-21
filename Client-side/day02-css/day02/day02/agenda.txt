@@ -1,0 +1,55 @@
+1- how to write css
+ - internal (inside html page)
+ - external ( css style sheet)
+ - inline ( inside html tag)
+ inline > internal > external 
+2- selectors
+    - element 
+    - class  .className
+    - id      #idName
+    - attribute   input[type="text"]
+    - div p { }   child  decedent 
+    - div > p     direct child 
+    - h1 + p       first paragraph 
+    - h1 ~ p      all paragraphs
+3- fonts
+ - font family
+ - style
+ - size
+ - variant
+ - font ( must send family and size )
+
+4- background
+- back color
+- image
+- size
+repeat ( no-repat , x , y)
+attachment --> fiexed 
+position 
+
+5- box model
+-  content - border - margin - padding
+
+6- decoration
+- text-decoration  , text-decoration-style
+
+7- display
+- block , inline , inline-block - none 
+- block full width allow width , height 
+- inline not allow width and height 
+- inline-block ( allow width , height but inline )
+-----------------------------------------------------------------------------------
+8- position
+- static - relative - absolute - fixed - sticky  
+9- z-index
+- 
+11- overflow 
+- visible - hidden - scroll - auto ( textWrap nowrap)
+12- spacing , line 
+- word spacing - letter spacing - line height
+
+13- psudoClass -> focus - hover - active - visited  
+13- psudoElements
+
+list 
+

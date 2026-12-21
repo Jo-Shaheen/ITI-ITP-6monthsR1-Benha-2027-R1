@@ -1,0 +1,40 @@
+hypertext markup language
+hypertext -> text contain links 
+markup -> tags describe page 
+
+doctype not tag 
+standard mode 
+quirks mode -> layout problem 
+
+meta --> 
+charset -> encoding 
+description -> seo 
+kw --> 
+http equiv ---> refresh seconds
+
+----------------------------------
+
+tags 
+    - opening closing ( paired tags )
+        p  , heading , pre , text formatting 
+
+    - self closed img 
+    - lis 
+    img map 
+
+    - grouping 
+    div , span 
+    -semantic tags --> header , main , nav -----
+
+    html entities
+
+    link to top up page  
+
+--------------------------------------------
+
+forms 
+types of input
+
+tables 
+rowspan 
+colspan

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Task 1: Cookies</h1>
+    <section aria-label="Cookie Controls">
+  <div>
+    <label for="cookieNameSet">Cookie Name</label>
+    <input type="text" id="cookieNameSet" placeholder="e.g. theme">
+
+    <label for="cookieValueSet">Cookie Value</label>
+    <input type="text" id="cookieValueSet" placeholder="e.g. dark">
+
+    <label for="cookieDaysSet">Expires (days)</label>
+    <input type="number" id="cookieDaysSet" placeholder="e.g. 7">
+
+    <button id="setCookie">Set Cookie</button>
+    <output id="setCookieOutput" for="cookieNameSet cookieValueSet cookieDaysSet"></output>
+  </div>
+
+  <div>
+    <label for="cookieNameGet">Cookie Name</label>
+    <input type="text" id="cookieNameGet" placeholder="e.g. theme">
+
+    <button id="getCookie">Get Cookie</button>
+    <output id="getCookieOutput" for="cookieNameGet"></output>
+  </div>
+
+  <div>
+    <label for="cookieNameDelete">Cookie Name</label>
+    <input type="text" id="cookieNameDelete" placeholder="e.g. theme">
+
+    <button id="deleteCookie">Delete Cookie</button>
+    <output id="deleteCookieOutput" for="cookieNameDelete"></output>
+  </div>
+
+  <div>
+    <button id="allCookies">All Cookies</button>
+    <output id="allCookiesOutput"></output>
+  </div>
+
+  <div>
+    <button id="deleteAllCookies">Delete All Cookies</button>
+    <output id="deleteAllCookiesOutput"></output>
+  </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
