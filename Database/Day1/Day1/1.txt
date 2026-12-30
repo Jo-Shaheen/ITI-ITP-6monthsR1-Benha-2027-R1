@@ -1,0 +1,53 @@
+- Basic Concepts
+- ERD
+
+(DBMS) 
+- SQL SERVER
+- Access
+- MY SQL
+- Postgres
+- Oracle
+
+
+Entity  :   Employees
+Single Key
+
+- Emp No          Key
+- Emp Name        Composite
+- Emp Address     Composite     
+- Emp Salary      Normal      
+- Emp Phone       MV
+- Emp Mail        MV
+- Emp Bdate       Normal
+- Emp Hdate       Normal
+- Emp Age         Derived
+
+Entity : Courses
+Candidate Key
+
+- Course No       Key
+- Course Name     Key
+
+Entity : Teach
+Composite Key
+
+- Student_No      
+- Course_ No
+
+Relation Types:
+- Binary   (2 Entities)
+- Recursive  (1 Entity)
+- Ternorary  (More Than 2 Entities)
+
+
+
+
+
+
+
+
+
+
+
+
+
